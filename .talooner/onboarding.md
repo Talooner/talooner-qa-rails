@@ -20,7 +20,7 @@ inconclusive or failed AI review blocks, decision model gated at ≥0.85.
 
 ## AI review
 
-on: provider openrouter, model deepseek/deepseek-v4.1-flash-1017.
+on: provider OpenCode Go, model deepseek-v4.1-flash.
 
 ## Decision model
 
